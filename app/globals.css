@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --rosewood: #86566c;
+  --blush: #ebcbd5;
+  --ivory: #fff9f5;
+  --gold: #d8b88c;
+  --mauve: #b58a9e;
+  --midnight-plum: #382a36;
+  --soft-rose: #f8edf0;
+  --matte: #f5efe9;
+  --shadow-soft: 0 24px 60px rgba(56, 42, 54, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--ivory);
+  --color-foreground: var(--midnight-plum);
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-cormorant);
+  --font-mono: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(235, 203, 213, 0.7), transparent 26%),
+    radial-gradient(circle at bottom right, rgba(216, 184, 140, 0.18), transparent 28%),
+    var(--ivory);
+  color: var(--midnight-plum);
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-display {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-body {
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+.font-metric {
+  font-family: var(--font-inter), sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(134, 86, 108, 0.12);
+  box-shadow: var(--shadow-soft);
+}
+
+.soft-ring {
+  box-shadow: 0 0 0 1px rgba(134, 86, 108, 0.14), 0 18px 35px rgba(56, 42, 54, 0.08);
+}
+
+.section-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .section-shell {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}

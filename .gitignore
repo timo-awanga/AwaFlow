@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local/editor files
+*.local
+.DS_Store
+*.log
